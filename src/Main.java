@@ -23,7 +23,7 @@ public class Main {
         // 4. Linear Search
         int linearResult = Algorithms.linearSearch(arr, target);
 
-        // 5. sort for Binary Search
+
         int[] sortedArr= arr.clone();
         Arrays.sort(sortedArr);
         int binaryResult = Algorithms.binarySearch(sortedArr, target);
